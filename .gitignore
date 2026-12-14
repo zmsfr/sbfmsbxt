@@ -1,0 +1,30 @@
+# ===== 书本封面识别系统 · Git 忽略规则 =====
+
+# 图片数据（可重新采集/划分，体积大，不入库）
+book_images/
+book_images_split/
+
+# 训练产物（模型权重、训练曲线，体积大，不入库）
+models/
+*.pth
+*.pt
+training_history.png
+
+# 运行时生成
+user_info.txt
+*.log
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
